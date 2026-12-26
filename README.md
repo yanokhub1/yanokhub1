@@ -74,9 +74,3 @@
   <img src="https://github-stats-extended.vercel.app/api?username=yanokhub1&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanokhub1&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 </div>
-
-### 🔥 Contribution Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=yanokhub1&theme=transparent&hide_border=true" width="80%" />
-</div>
