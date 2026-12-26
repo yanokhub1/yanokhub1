@@ -46,10 +46,12 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
 </p>
+
 **Development Tools**
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark" />
 </p>
+
 **AI / Machine Learning**
 <p align="center">
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
@@ -58,6 +60,7 @@
   <img src="https://img.shields.io/badge/NumPy-222222?style=for-the-badge&logo=numpy&logoColor=blue" />
   <img src="https://img.shields.io/badge/Pandas-222222?style=for-the-badge&logo=pandas&logoColor=white" />
 </p>
+
 **Core Computer Science**
 <p align="center">
   <img src="https://img.shields.io/badge/Algorithms-222222?style=for-the-badge" />
@@ -68,8 +71,8 @@
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yanokhub1&show_icons=true&theme=transparent&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanokhub1&layout=compact&theme=transparent&hide_border=true" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=yanokhub1&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=yanokhub1&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 </div>
 
 ### 🔥 Contribution Activity
